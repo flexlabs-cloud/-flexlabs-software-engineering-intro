@@ -1,0 +1,62 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Inventory System</title>
+<link rel="stylesheet" href="../materials/css-basics.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Inventory Management System</h1>
+
+<div class="section">
+<h2>Product List</h2>
+
+<table>
+<tr>
+<th>No</th>
+<th>Product</th>
+<th>Category</th>
+<th>Stock</th>
+<th>Price</th>
+</tr>
+
+<tr>
+<td>1</td>
+<td>Keyboard</td>
+<td>Electronics</td>
+<td>10</td>
+<td>250000</td>
+</tr>
+
+</table>
+
+</div>
+
+<div class="section">
+<h2>Add Product</h2>
+
+<label>Product Name</label><br>
+<input id="product"><br><br>
+
+<button onclick="saveProduct()">Save Product</button>
+
+<p id="message"></p>
+
+</div>
+
+</div>
+
+<script>
+function saveProduct(){
+let name = document.getElementById("product").value;
+document.getElementById("message").innerText =
+"Product " + name + " added successfully";
+}
+</script>
+
+</body>
+</html>

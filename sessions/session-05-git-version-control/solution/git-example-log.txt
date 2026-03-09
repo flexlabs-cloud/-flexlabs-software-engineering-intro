@@ -1,0 +1,8 @@
+
+commit a1b2c3
+Author: Student
+Message: first commit
+
+commit d4e5f6
+Author: Student
+Message: added inventory page
